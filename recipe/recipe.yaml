@@ -14,7 +14,7 @@
 schema_version: 1
 
 context:
-  version: "1.17.0"
+  version: "1.19.1"
 
 package:
   name: gftl
@@ -22,7 +22,7 @@ package:
 
 source:
   url: https://github.com/Goddard-Fortran-Ecosystem/gFTL/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 2a86047d329297c1c6147b1619d1412259a21d9c2188e229ebf6c4e73ec51546
+  sha256: ac52ff93bc38423bf6773becc9fac10ee70aec56fc8ae0b6a0b2c9b90adb1c1c
 
 build:
   number: 0
